@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Manan Automation",
+  "description": "Manan Automation - Your hub for YouTube growth, AI tools, and online income automation. Get premium access to top creative and productivity tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
